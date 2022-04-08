@@ -1,7 +1,3 @@
-# Welcome to the Overlappy wiki!
-
-
----
 # Links
 * [Readme](https://github.com/GenEugene/Overlappy#readme)
 * [Progress](https://github.com/GenEugene/Overlappy/projects/1)
