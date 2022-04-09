@@ -1,6 +1,2 @@
-# Links
-* [Readme](https://github.com/GenEugene/Overlappy#readme)
-* [Progress](https://github.com/GenEugene/Overlappy/projects/1)
-* [Issues](https://github.com/GenEugene/Overlappy/issues)
-* [Mile: Reconstruct](https://github.com/GenEugene/Overlappy/milestone/1)
-* [Mile: New features](https://github.com/GenEugene/Overlappy/milestone/2)
+Welcome
+The Overlappy script now is under full reconstruction. Most stable version v0.1.1 located in **MASTER** branch. In **DEVELOP** branch
